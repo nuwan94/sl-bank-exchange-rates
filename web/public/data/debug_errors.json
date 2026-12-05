@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T08:04:04.730327+05:30",
+  "fetched_at": "2026-12-05T16:56:34.032378+05:30",
   "errors": {
     "boc": "HTTP error fetching boc: 403 Forbidden",
     "combank": "HTTP error fetching combank: 403 Forbidden"
