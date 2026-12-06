@@ -1,7 +1,6 @@
 {
-  "fetched_at": "2026-12-06T00:56:40.056266+05:30",
+  "fetched_at": "2026-12-06T06:35:46.782478+05:30",
   "errors": {
-    "peoples": "No rates parsed (fetched 304392 chars, preview: '<!DOCTYPE html> <html lang=\"en-US\"> <head> \\t<meta charset=\"UTF-8\"> \\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\\t\\t<title>Exchange Rates &#8211; People&#039;s Bank</title> <meta name=\\'robots\\' content=\\'max-image-preview:large\\' /> <link rel=\"alternate\" hr')",
     "boc": "HTTP error fetching boc: 403 Forbidden",
     "combank": "HTTP error fetching combank: 403 Forbidden"
   }
