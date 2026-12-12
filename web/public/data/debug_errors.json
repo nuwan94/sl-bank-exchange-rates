@@ -1,7 +1,6 @@
 {
-  "fetched_at": "2026-12-11T23:01:49.832680+05:30",
+  "fetched_at": "2026-12-12T14:35:58.628082+05:30",
   "errors": {
-    "boc": "HTTP error fetching boc: 403 Forbidden",
-    "combank": "HTTP error fetching combank: 403 Forbidden"
+    "seylan": "No rates parsed (fetched 1984 chars, preview: '<!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">     <title></title>     <style>         body {             font-family: \"Arial\";         }     </style>     <script type=\"text/javascript\">     window.awsWafCoo')"
   }
 }
