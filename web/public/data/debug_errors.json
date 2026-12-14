@@ -1,6 +1,9 @@
 {
-  "fetched_at": "2026-12-14T10:54:41.595056+05:30",
+  "fetched_at": "2026-12-15T04:36:02.778481+05:30",
   "errors": {
+    "sampath": "HTTP error fetching sampath: 403 Forbidden",
+    "hnb": "HTTP error fetching hnb: 403 Forbidden",
+    "peoples": "No rates parsed (fetched 247 chars, preview: \"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 16608669770959484044<br><br><a href='javascript:history.back();'>[Go Back]</a></body></html>\")",
     "seylan": "No rates parsed (fetched 1984 chars, preview: '<!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">     <title></title>     <style>         body {             font-family: \"Arial\";         }     </style>     <script type=\"text/javascript\">     window.awsWafCoo')"
   }
 }
