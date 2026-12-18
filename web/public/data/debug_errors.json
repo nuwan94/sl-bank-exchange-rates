@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-18T13:10:48.036892+05:30",
+  "fetched_at": "2026-12-18T20:07:54.623073+05:30",
   "errors": {
     "sampath": "Expecting value: line 1 column 1 (char 0)",
-    "peoples": "No rates parsed (fetched 245 chars, preview: \"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 132617745315837003<br><br><a href='javascript:history.back();'>[Go Back]</a></body></html>\")",
+    "peoples": "No rates parsed (fetched 245 chars, preview: \"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 132617745322928127<br><br><a href='javascript:history.back();'>[Go Back]</a></body></html>\")",
     "boc": "HTTP error fetching boc: 403 Forbidden",
     "combank": "HTTP error fetching combank: 403 Forbidden",
     "seylan": "No rates parsed (fetched 1984 chars, preview: '<!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">     <title></title>     <style>         body {             font-family: \"Arial\";         }     </style>     <script type=\"text/javascript\">     window.awsWafCoo')"
