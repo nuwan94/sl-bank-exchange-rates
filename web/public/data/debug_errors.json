@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-19T07:26:56.261642+05:30",
+  "fetched_at": "2026-12-19T12:59:03.007740+05:30",
   "errors": {
-    "peoples": "No rates parsed (fetched 245 chars, preview: \"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 132617745325999183<br><br><a href='javascript:history.back();'>[Go Back]</a></body></html>\")",
+    "peoples": "No rates parsed (fetched 245 chars, preview: \"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 132617745329708335<br><br><a href='javascript:history.back();'>[Go Back]</a></body></html>\")",
     "seylan": "No rates parsed (fetched 1984 chars, preview: '<!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">     <title></title>     <style>         body {             font-family: \"Arial\";         }     </style>     <script type=\"text/javascript\">     window.awsWafCoo')"
   }
 }
