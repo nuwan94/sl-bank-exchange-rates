@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-26T06:19:58.654362+05:30",
+  "fetched_at": "2026-12-26T12:26:02.180604+05:30",
   "errors": {
-    "peoples": "Network error fetching peoples: timed out",
+    "peoples": "No rates parsed (fetched 306550 chars, preview: '<!DOCTYPE html> <html lang=\"en-US\"> <head> \\t<meta charset=\"UTF-8\"> \\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\\t\\t<title>Exchange Rates &#8211; People&#039;s Bank</title> <meta name=\\'robots\\' content=\\'max-image-preview:large\\' /> <link rel=\"alternate\" hr')",
     "boc": "HTTP error fetching boc: 403 Forbidden",
     "combank": "HTTP error fetching combank: 403 Forbidden",
     "seylan": "No rates parsed (fetched 1984 chars, preview: '<!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">     <title></title>     <style>         body {             font-family: \"Arial\";         }     </style>     <script type=\"text/javascript\">     window.awsWafCoo')"
