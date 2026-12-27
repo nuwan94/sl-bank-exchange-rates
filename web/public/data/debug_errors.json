@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-27T07:41:24.654192+05:30",
+  "fetched_at": "2026-12-27T14:39:05.693175+05:30",
   "errors": {
-    "peoples": "Network error fetching peoples: timed out",
+    "hnb": "HTTP error fetching hnb: 403 Forbidden",
     "boc": "HTTP error fetching boc: 403 Forbidden",
     "combank": "HTTP error fetching combank: 403 Forbidden",
     "seylan": "No rates parsed (fetched 1984 chars, preview: '<!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">     <title></title>     <style>         body {             font-family: \"Arial\";         }     </style>     <script type=\"text/javascript\">     window.awsWafCoo')"
