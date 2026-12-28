@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-28T06:01:10.292185+05:30",
+  "fetched_at": "2026-12-28T13:09:46.977774+05:30",
   "errors": {
-    "peoples": "Network error fetching peoples: timed out",
+    "sampath": "Unexpected error fetching sampath: The read operation timed out",
     "boc": "HTTP error fetching boc: 403 Forbidden",
     "combank": "HTTP error fetching combank: 403 Forbidden",
     "seylan": "No rates parsed (fetched 1984 chars, preview: '<!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">     <title></title>     <style>         body {             font-family: \"Arial\";         }     </style>     <script type=\"text/javascript\">     window.awsWafCoo')"
