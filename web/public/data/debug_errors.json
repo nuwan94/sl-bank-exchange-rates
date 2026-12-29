@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T23:09:52.761034+05:30",
+  "fetched_at": "2026-12-30T04:29:30.576643+05:30",
   "errors": {
     "peoples": "Network error fetching peoples: timed out",
     "boc": "HTTP error fetching boc: 403 Forbidden",
